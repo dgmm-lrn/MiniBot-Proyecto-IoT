@@ -1,0 +1,15 @@
+La prática 5 
+
+------- Piedra_Papel_Tijeras.ino ----------
+
+Es necesario abrir el .zip desde
+Sketch -> Include library -> Add .zip Library
+
+Y abrirlo con
+
+File -> Examples -> buscar el nombre de la librería
+
+Se necesita la cuenta de Edge Impulse para la respuesta de imagen debido a la alternativa usada
+
+
+

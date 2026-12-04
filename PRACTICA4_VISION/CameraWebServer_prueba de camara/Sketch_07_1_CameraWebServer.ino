@@ -30,8 +30,8 @@
 // ===========================
 // Enter your WiFi credentials
 // ===========================
-const char* ssid     = "Totalplay-30AA";
-const char* password = "30AA344769BSQhmz";
+const char* ssid     = "---------------";
+const char* password = "---------------";
 camera_config_t config;
 
 void startCameraServer();
